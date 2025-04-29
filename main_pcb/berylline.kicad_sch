@@ -1533,7 +1533,7 @@
 	)
 	(no_connect
 		(at 64.77 55.88)
-		(uuid "921f4c03-d154-465f-9611-4eed29234176")
+		(uuid "ac3d8ddd-998d-4d07-bbcf-0f7864be2d0b")
 	)
 	(no_connect
 		(at 29.21 53.34)
@@ -1720,7 +1720,7 @@
 		(uuid "0230e424-6469-4480-9da8-358c3006737c")
 	)
 	(label "SW7"
-		(at 64.77 50.8 0)
+		(at 64.77 48.26 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1739,18 +1739,8 @@
 		)
 		(uuid "20ae3637-d703-47e8-9e6f-6526d8689406")
 	)
-	(label "SW13"
-		(at 29.21 45.72 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "25079c7c-bf3e-4c92-8d00-cf14e6dad7a5")
-	)
 	(label "SW11"
-		(at 29.21 38.1 180)
+		(at 29.21 48.26 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1759,8 +1749,18 @@
 		)
 		(uuid "294b0de5-d648-4495-b6a8-5996a41cc227")
 	)
+	(label "SW13"
+		(at 29.21 50.8 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "2a4c3933-b986-4809-a1e4-1b7a734bb92d")
+	)
 	(label "SW10"
-		(at 29.21 40.64 180)
+		(at 29.21 38.1 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1770,7 +1770,7 @@
 		(uuid "3658d848-f006-48ab-8910-dfa3939e66d8")
 	)
 	(label "SW2"
-		(at 64.77 38.1 0)
+		(at 64.77 45.72 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1780,12 +1780,12 @@
 		(uuid "3926155f-957a-4d70-a2c7-19c113e62aac")
 	)
 	(label "SW8"
-		(at 64.77 48.26 0)
+		(at 29.21 43.18 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "3fccea52-477c-4cab-bc14-2739acff6a31")
 	)
@@ -1810,7 +1810,7 @@
 		(uuid "5bfdd2a2-2f1a-45be-a826-31f1da889815")
 	)
 	(label "SW9"
-		(at 29.21 43.18 180)
+		(at 29.21 40.64 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1839,8 +1839,8 @@
 		)
 		(uuid "91ea30bd-cede-4288-a62d-af69cddd59a3")
 	)
-	(label "SW15"
-		(at 190.5 63.5 180)
+	(label "SW1"
+		(at 109.728 27.94 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1890,7 +1890,7 @@
 		(uuid "ad1f65d7-9cc3-4ec0-85bb-d8c27d0bdb13")
 	)
 	(label "SW5"
-		(at 64.77 40.64 0)
+		(at 64.77 53.34 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1920,7 +1920,7 @@
 		(uuid "c2d3b5a9-0d16-4741-bc29-221013d8bc48")
 	)
 	(label "SW6"
-		(at 64.77 53.34 0)
+		(at 64.77 50.8 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1929,18 +1929,18 @@
 		)
 		(uuid "d0583e07-63c3-405b-a068-24eb789ebcc1")
 	)
-	(label "SW15"
-		(at 29.21 50.8 180)
+	(label "SW1"
+		(at 64.77 38.1 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "d5ded0fb-e643-4a6e-bbf3-e67c03287a17")
 	)
 	(label "SW12"
-		(at 29.21 48.26 180)
+		(at 29.21 45.72 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1950,7 +1950,7 @@
 		(uuid "dc75932c-dc32-43fa-97b2-3c2eeca14b7f")
 	)
 	(label "SW4"
-		(at 64.77 43.18 0)
+		(at 64.77 40.64 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1970,7 +1970,7 @@
 		(uuid "eb693577-3220-4023-a6cd-28f797f92149")
 	)
 	(label "SW3"
-		(at 64.77 45.72 0)
+		(at 64.77 43.18 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2059,7 +2059,7 @@
 				)
 			)
 		)
-		(property "Footprint" "switches:Socket_MX_KS-33B_Rev_Both_Up_less_silk"
+		(property "Footprint" "Keyboard_Reversible:Choc_Hotswap_Reversible"
 			(at 135.89 58.42 0)
 			(effects
 				(font
@@ -2103,7 +2103,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 200.66 63.5 0)
+		(at 119.888 27.94 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2112,7 +2112,7 @@
 		(fields_autoplaced yes)
 		(uuid "16efb0fb-4b31-4ddd-b5c2-021b5030892c")
 		(property "Reference" "#PWR026"
-			(at 200.66 69.85 0)
+			(at 119.888 34.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2121,7 +2121,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 200.66 68.58 0)
+			(at 119.888 33.02 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2129,7 +2129,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 200.66 63.5 0)
+			(at 119.888 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2138,7 +2138,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 200.66 63.5 0)
+			(at 119.888 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2147,7 +2147,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 200.66 63.5 0)
+			(at 119.888 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2391,7 +2391,7 @@
 				)
 			)
 		)
-		(property "Footprint" "switches:Socket_MX_KS-33B_Rev_Both_Up_less_silk"
+		(property "Footprint" "Keyboard_Reversible:Choc_Hotswap_Reversible"
 			(at 154.94 40.64 0)
 			(effects
 				(font
@@ -2525,7 +2525,7 @@
 				)
 			)
 		)
-		(property "Footprint" "switches:Socket_MX_KS-33B_Rev_Both_Up_less_silk"
+		(property "Footprint" "Keyboard_Reversible:Choc_Hotswap_Reversible"
 			(at 137.16 24.13 0)
 			(effects
 				(font
@@ -2593,7 +2593,7 @@
 				)
 			)
 		)
-		(property "Footprint" "switches:Socket_MX_KS-33B_Rev_Both_Up_less_silk"
+		(property "Footprint" "Keyboard_Reversible:Choc_Hotswap_Reversible"
 			(at 154.94 24.13 0)
 			(effects
 				(font
@@ -2661,7 +2661,7 @@
 				)
 			)
 		)
-		(property "Footprint" "switches:Socket_MX_KS-33B_Rev_Both_Up_less_silk"
+		(property "Footprint" "Keyboard_Reversible:Choc_Hotswap_Reversible"
 			(at 115.57 58.42 0)
 			(effects
 				(font
@@ -2853,7 +2853,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 195.58 63.5 0)
+		(at 114.808 27.94 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2861,8 +2861,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "54485a6b-6833-4ae7-9d1e-9d1c74889648")
-		(property "Reference" "S15"
-			(at 195.58 55.88 0)
+		(property "Reference" "S1"
+			(at 114.808 20.32 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2870,15 +2870,15 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 195.58 58.42 0)
+			(at 114.808 22.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" "switches:Kailh_socket_MX_reversible"
-			(at 195.58 58.42 0)
+		(property "Footprint" "Keyboard_Reversible:Choc_Hotswap_Reversible"
+			(at 114.808 22.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2887,7 +2887,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 195.58 58.42 0)
+			(at 114.808 22.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2896,7 +2896,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 195.58 63.5 0)
+			(at 114.808 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2913,7 +2913,7 @@
 		(instances
 			(project "berylline"
 				(path "/2468cf36-596d-4fd6-ba05-35dba7a7487b"
-					(reference "S15")
+					(reference "S1")
 					(unit 1)
 				)
 			)
@@ -2945,7 +2945,7 @@
 				)
 			)
 		)
-		(property "Footprint" "switches:Socket_MX_KS-33B_Rev_Both_Up_less_silk"
+		(property "Footprint" "Keyboard_Reversible:Choc_Hotswap_Reversible"
 			(at 196.85 40.64 0)
 			(effects
 				(font
@@ -3015,7 +3015,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_3.5mm"
+		(property "Footprint" "MountingHole:MountingHole_4mm_Pad"
 			(at 240.03 41.91 0)
 			(effects
 				(font
@@ -3046,74 +3046,6 @@
 			(project "berylline"
 				(path "/2468cf36-596d-4fd6-ba05-35dba7a7487b"
 					(reference "H3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Switch:SW_Push")
-		(at 242.57 147.32 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "5f220346-93d4-40d7-b808-71e7695e35f5")
-		(property "Reference" "RSW2"
-			(at 242.57 139.446 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SW_Push_Reset"
-			(at 242.57 141.986 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_B3U-1000P"
-			(at 242.57 142.24 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 242.57 142.24 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 242.57 147.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "dde98e44-7106-492e-b016-4144b634a719")
-		)
-		(pin "2"
-			(uuid "634ee210-6111-4b79-babd-0be622512dbd")
-		)
-		(instances
-			(project "berylline"
-				(path "/2468cf36-596d-4fd6-ba05-35dba7a7487b"
-					(reference "RSW2")
 					(unit 1)
 				)
 			)
@@ -3211,7 +3143,7 @@
 				)
 			)
 		)
-		(property "Footprint" "switches:Socket_MX_KS-33B_Rev_Both_Up_less_silk"
+		(property "Footprint" "Keyboard_Reversible:Choc_Hotswap_Reversible"
 			(at 137.16 40.64 0)
 			(effects
 				(font
@@ -3609,7 +3541,7 @@
 				)
 			)
 		)
-		(property "Footprint" "switches:Socket_MX_KS-33B_Rev_Both_Up_less_silk"
+		(property "Footprint" "Keyboard_Reversible:Choc_Hotswap_Reversible"
 			(at 196.85 24.13 0)
 			(effects
 				(font
@@ -4011,7 +3943,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_B3U-1000P"
+		(property "Footprint" "Button_Switch_THT:SW_SPST_Omron_B3F-315x_Angled"
 			(at 242.57 130.81 0)
 			(effects
 				(font
@@ -4055,7 +3987,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole")
-		(at 240.03 31.75 0)
+		(at 229.362 29.972 0)
 		(unit 1)
 		(exclude_from_sim yes)
 		(in_bom no)
@@ -4064,7 +3996,7 @@
 		(fields_autoplaced yes)
 		(uuid "d0b20e7a-d521-45a8-a3ce-ee6ebb12e53b")
 		(property "Reference" "H1"
-			(at 242.57 30.4799 0)
+			(at 231.902 28.7019 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4073,7 +4005,7 @@
 			)
 		)
 		(property "Value" "MountingHole"
-			(at 242.57 33.0199 0)
+			(at 231.902 31.2419 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4081,8 +4013,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_3.5mm"
-			(at 240.03 31.75 0)
+		(property "Footprint" "MountingHole:MountingHole_4mm_Pad"
+			(at 229.362 29.972 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4091,7 +4023,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 240.03 31.75 0)
+			(at 229.362 29.972 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4100,7 +4032,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
-			(at 240.03 31.75 0)
+			(at 229.362 29.972 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4143,7 +4075,7 @@
 				)
 			)
 		)
-		(property "Footprint" "switches:Socket_MX_KS-33B_Rev_Both_Up_less_silk"
+		(property "Footprint" "Keyboard_Reversible:Choc_Hotswap_Reversible"
 			(at 153.67 58.42 0)
 			(effects
 				(font
@@ -4277,7 +4209,7 @@
 				)
 			)
 		)
-		(property "Footprint" "switches:Socket_MX_KS-33B_Rev_Both_Up_less_silk"
+		(property "Footprint" "Keyboard_Reversible:Choc_Hotswap_Reversible"
 			(at 175.26 24.13 0)
 			(effects
 				(font
@@ -4479,7 +4411,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_3.5mm"
+		(property "Footprint" "MountingHole:MountingHole_4mm_Pad"
 			(at 240.03 36.83 0)
 			(effects
 				(font
@@ -4743,7 +4675,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_3.5mm"
+		(property "Footprint" "MountingHole:MountingHole_4mm_Pad"
 			(at 240.03 46.99 0)
 			(effects
 				(font
@@ -4805,7 +4737,7 @@
 				)
 			)
 		)
-		(property "Footprint" "switches:Socket_MX_KS-33B_Rev_Both_Up_less_silk"
+		(property "Footprint" "Keyboard_Reversible:Choc_Hotswap_Reversible"
 			(at 175.26 40.64 0)
 			(effects
 				(font
@@ -4873,7 +4805,7 @@
 				)
 			)
 		)
-		(property "Footprint" "switches:Socket_MX_KS-33B_Rev_Both_Up_less_silk"
+		(property "Footprint" "Keyboard_Reversible:Choc_Hotswap_Reversible"
 			(at 116.84 40.64 0)
 			(effects
 				(font
