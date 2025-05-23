@@ -640,7 +640,7 @@
 				(allow_two_segments yes)
 				(prefer_zone_connections yes)
 			)
-			(uuid "b28b27a4-6a89-46c3-b1cb-db4c2c29c797")
+			(uuid "69f5474b-a9d9-41e2-80a1-daf2386801f3")
 		)
 		(pad "2" smd rect
 			(at 2.8 -5.9)
@@ -680,7 +680,7 @@
 				(allow_two_segments yes)
 				(prefer_zone_connections yes)
 			)
-			(uuid "a42f012c-cf7e-41c9-9ade-96d80118f640")
+			(uuid "58a54f15-d87c-4060-9217-fab60bf55c25")
 		)
 		(group ""
 			(uuid "aef229d4-92bb-4f0e-b37e-f11ae2bf2665")
@@ -1688,7 +1688,7 @@
 				(allow_two_segments yes)
 				(prefer_zone_connections yes)
 			)
-			(uuid "66ad725b-4b75-4153-be29-b467e3953df7")
+			(uuid "72827d2a-3ac4-4304-89a4-a1aca51069f3")
 		)
 		(pad "2" smd rect
 			(at 2.8 -5.9)
@@ -1728,7 +1728,7 @@
 				(allow_two_segments yes)
 				(prefer_zone_connections yes)
 			)
-			(uuid "5fc86295-c663-4b4e-9254-ed80e26f323f")
+			(uuid "9853009f-66b9-4f77-a47c-fe6168277ec8")
 		)
 		(group ""
 			(uuid "ed9d87eb-aafa-4769-8507-2dd321cb62d2")
@@ -2112,7 +2112,7 @@
 		)
 		(fp_line
 			(start -3.525 -6.025)
-			(end -6.575 -6.024999)
+			(end -6.575 -6.024998)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -2131,7 +2131,7 @@
 			(uuid "5a4ab5cb-08c0-4691-9f02-10a476c0a813")
 		)
 		(fp_line
-			(start -6.575 -6.024999)
+			(start -6.575 -6.024998)
 			(end -7.275 -5.3)
 			(stroke
 				(width 0.15)
@@ -2262,7 +2262,7 @@
 				(allow_two_segments yes)
 				(prefer_zone_connections yes)
 			)
-			(uuid "3aa364cd-db06-41c1-a8e4-4531f0956147")
+			(uuid "d4367922-d614-463f-9220-4eaa58210428")
 		)
 		(pad "2" smd rect
 			(at 2.8 -5.9 170)
@@ -2302,7 +2302,7 @@
 				(allow_two_segments yes)
 				(prefer_zone_connections yes)
 			)
-			(uuid "c818e886-d658-4925-aba8-3f4c7f6b057d")
+			(uuid "1a1c7b22-792d-42fc-8e07-bbab9abf22bf")
 		)
 		(group ""
 			(uuid "66d803b5-2ef0-45c8-98ba-ba2b72afcae7")
@@ -2834,7 +2834,7 @@
 				(allow_two_segments yes)
 				(prefer_zone_connections yes)
 			)
-			(uuid "34222043-a4f0-4591-8ea0-16f3f73054ee")
+			(uuid "6068bf97-1129-4964-9d89-7fceb7c2fc53")
 		)
 		(pad "2" smd rect
 			(at 2.8 -5.9)
@@ -2874,7 +2874,7 @@
 				(allow_two_segments yes)
 				(prefer_zone_connections yes)
 			)
-			(uuid "527ccc26-1396-4079-96c4-fc878e14cc5b")
+			(uuid "743b6291-bd21-4c09-ac49-792a558afefd")
 		)
 		(group ""
 			(uuid "5d212807-e680-4aa0-9330-663fbce9cfe4")
@@ -3509,7 +3509,7 @@
 				(allow_two_segments yes)
 				(prefer_zone_connections yes)
 			)
-			(uuid "f9ccc42b-c79e-45eb-85ee-4fabf10c0ed1")
+			(uuid "b5371324-f737-42fa-be06-db7d3cd96742")
 		)
 		(pad "2" smd rect
 			(at 2.8 -5.9)
@@ -3549,7 +3549,7 @@
 				(allow_two_segments yes)
 				(prefer_zone_connections yes)
 			)
-			(uuid "8aff7d5d-aa43-4719-b6ff-26a6ac9257fc")
+			(uuid "e6b76feb-d480-4251-97fa-ed847292e37a")
 		)
 		(group ""
 			(uuid "c277dd38-0b1e-4ad9-879f-627c1a19da41")
@@ -4289,7 +4289,7 @@
 				(allow_two_segments yes)
 				(prefer_zone_connections yes)
 			)
-			(uuid "726d59df-4b55-4277-84d1-ca2489233579")
+			(uuid "498824fc-8277-49a2-837f-36a62eecb38c")
 		)
 		(pad "2" smd rect
 			(at 2.8 -5.9 3)
@@ -4329,7 +4329,7 @@
 				(allow_two_segments yes)
 				(prefer_zone_connections yes)
 			)
-			(uuid "a7bd2386-6081-400a-960a-5b01f2802aee")
+			(uuid "467ad159-7994-4736-ae7d-1f4b99836553")
 		)
 		(group ""
 			(uuid "3c2e94d5-88e1-4e68-a84a-4a05b63fafc2")
@@ -4861,7 +4861,7 @@
 				(allow_two_segments yes)
 				(prefer_zone_connections yes)
 			)
-			(uuid "ad46e964-4b17-424b-95d9-7ac5675ec299")
+			(uuid "a2298fc7-24f9-4b68-9ac7-78bdc24233b6")
 		)
 		(pad "2" smd rect
 			(at 2.8 -5.9)
@@ -4901,7 +4901,7 @@
 				(allow_two_segments yes)
 				(prefer_zone_connections yes)
 			)
-			(uuid "13cfefe4-4dee-4d51-aed7-0104159bc4b4")
+			(uuid "12dcdd66-eeb6-4e70-bc29-312d5fd5bc36")
 		)
 		(group ""
 			(uuid "35d26a8c-ba46-417a-97f9-6fc90c05b7f0")
@@ -5435,7 +5435,7 @@
 				(allow_two_segments yes)
 				(prefer_zone_connections yes)
 			)
-			(uuid "365e1de6-b49c-4846-bf40-fff20c91c8e1")
+			(uuid "c92d4b94-e8e2-4a47-8795-bc6f9dd96d04")
 		)
 		(pad "2" smd rect
 			(at 2.8 -5.9 3)
@@ -5475,7 +5475,7 @@
 				(allow_two_segments yes)
 				(prefer_zone_connections yes)
 			)
-			(uuid "7585076d-84b2-4c91-9abc-6d875059cd08")
+			(uuid "ad8f3a64-5afa-4747-a1ea-d7d587642b4e")
 		)
 		(group ""
 			(uuid "3b7418b3-a2ed-41f7-8dcc-1ccb04c8d74b")
@@ -6012,7 +6012,7 @@
 		)
 		(fp_arc
 			(start -2.275 -7.275)
-			(mid -2.641116 -6.391117)
+			(mid -2.641116 -6.391119)
 			(end -3.525 -6.025)
 			(stroke
 				(width 0.15)
@@ -6112,7 +6112,7 @@
 				(allow_two_segments yes)
 				(prefer_zone_connections yes)
 			)
-			(uuid "f52c1f42-4a76-48f2-97aa-93265b015454")
+			(uuid "ab93a2fb-1134-4789-a9b9-4e9698b6a323")
 		)
 		(pad "2" smd rect
 			(at 2.8 -5.9 7)
@@ -6152,7 +6152,7 @@
 				(allow_two_segments yes)
 				(prefer_zone_connections yes)
 			)
-			(uuid "1cde26df-23a7-4ae0-8714-e455fea3a609")
+			(uuid "59c68b1f-100a-43b2-9363-3d833f1bd5c0")
 		)
 		(group ""
 			(uuid "20712238-99be-4945-929e-a58c50e2e488")
@@ -6686,7 +6686,7 @@
 				(allow_two_segments yes)
 				(prefer_zone_connections yes)
 			)
-			(uuid "5077d43c-9a58-40a9-b561-61a7bdb3b46a")
+			(uuid "f4ceedaf-f0e0-4cb5-bfcd-e62ca6295261")
 		)
 		(pad "2" smd rect
 			(at 2.8 -5.9 3)
@@ -6726,7 +6726,7 @@
 				(allow_two_segments yes)
 				(prefer_zone_connections yes)
 			)
-			(uuid "1741f609-4d18-41e5-9ad2-2a72ae7c326c")
+			(uuid "5098dd34-57f1-4454-852d-92a041519c4f")
 		)
 		(group ""
 			(uuid "416769d5-eb95-4822-80aa-3b56465d3d37")
@@ -7258,7 +7258,7 @@
 				(allow_two_segments yes)
 				(prefer_zone_connections yes)
 			)
-			(uuid "772c64a5-ec48-40b0-a413-6d4c4a76561a")
+			(uuid "4a3ab44e-064f-479f-bc22-32b95fdba6cb")
 		)
 		(pad "2" smd rect
 			(at 2.8 -5.9)
@@ -7298,7 +7298,7 @@
 				(allow_two_segments yes)
 				(prefer_zone_connections yes)
 			)
-			(uuid "970e2b7d-7c68-47ae-89cd-cf9ac339337d")
+			(uuid "e6a49aff-9378-454a-a7f4-6bd0dae3983b")
 		)
 		(group ""
 			(uuid "41cd778f-fd08-4558-a8c4-f0be20d616da")
@@ -7830,7 +7830,7 @@
 				(allow_two_segments yes)
 				(prefer_zone_connections yes)
 			)
-			(uuid "a656ec8d-849d-4c75-9ed5-1f8001b372ec")
+			(uuid "7567cbf9-f905-4d48-938e-526b6dfeae36")
 		)
 		(pad "2" smd rect
 			(at 2.8 -5.9)
@@ -7870,7 +7870,7 @@
 				(allow_two_segments yes)
 				(prefer_zone_connections yes)
 			)
-			(uuid "486d0086-bfdd-41ae-8147-dc9227dc8669")
+			(uuid "5938c18a-0138-4d68-858c-e36b91f1932d")
 		)
 		(group ""
 			(uuid "db451b77-346b-4e52-a87f-b6fdbc8acd7c")
@@ -8402,7 +8402,7 @@
 				(allow_two_segments yes)
 				(prefer_zone_connections yes)
 			)
-			(uuid "6b8919c1-7092-4217-b6d9-0d5c3aea7bd2")
+			(uuid "98476d1d-68f9-4e4d-86c6-111dd090e744")
 		)
 		(pad "2" smd rect
 			(at 2.8 -5.9)
@@ -8442,7 +8442,7 @@
 				(allow_two_segments yes)
 				(prefer_zone_connections yes)
 			)
-			(uuid "30376580-bc73-4cf2-b741-a36fe808ac1b")
+			(uuid "8b93f83a-88a1-49a8-bac2-0517a25f0601")
 		)
 		(group ""
 			(uuid "b0d25684-8d2e-4ddb-9b25-6a4f7d231f0a")
@@ -13851,6 +13851,44 @@
 		)
 	)
 	(zone
+		(net 17)
+		(net_name "/SW8")
+		(layer "F.Cu")
+		(uuid "11726dc6-b9c5-4186-ac6d-ba8f80e69e92")
+		(name "$teardrop_padvia$")
+		(hatch full 0.1)
+		(priority 30001)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(filled_areas_thickness no)
+		(fill yes
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 1)
+			(island_area_min 10)
+		)
+		(polygon
+			(pts
+				(xy 219.313359 128.863418) (xy 219.136582 128.686641) (xy 217.860929 129.482136) (xy 218.434293 130.732843)
+				(xy 219.685 129.482136)
+			)
+		)
+		(filled_polygon
+			(layer "F.Cu")
+			(pts
+				(xy 219.313359 128.863418) (xy 219.136582 128.686641) (xy 217.860929 129.482136) (xy 218.434293 130.732843)
+				(xy 219.685 129.482136)
+			)
+		)
+	)
+	(zone
 		(net 16)
 		(net_name "/SW7")
 		(layer "F.Cu")
@@ -14212,46 +14250,6 @@
 		)
 	)
 	(zone
-		(net 17)
-		(net_name "/SW8")
-		(layer "F.Cu")
-		(uuid "3f14e26b-a541-4afe-924b-b6d9395c8a30")
-		(name "$teardrop_padvia$")
-		(hatch full 0.1)
-		(priority 30021)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(filled_areas_thickness no)
-		(fill yes
-			(thermal_gap 0.5)
-			(thermal_bridge_width 0.5)
-			(island_removal_mode 1)
-			(island_area_min 10)
-		)
-		(polygon
-			(pts
-				(xy 219.313359 128.863418) (xy 219.136582 128.686641) (xy 217.860929 129.482136) (xy 218.434293 130.732843)
-				(xy 219.685 129.482136)
-			)
-		)
-		(filled_polygon
-			(layer "F.Cu")
-			(pts
-				(xy 219.143156 128.693215) (xy 219.312342 128.862401) (xy 219.314099 128.86465) (xy 219.680294 129.474301)
-				(xy 219.681616 129.483157) (xy 219.678537 129.488598) (xy 218.44619 130.720945) (xy 218.437917 130.724372)
-				(xy 218.429644 130.720945) (xy 218.427281 130.717548) (xy 217.865217 129.491491) (xy 217.864886 129.482544)
-				(xy 217.869662 129.47669) (xy 219.128694 128.691559) (xy 219.137525 128.69009)
-			)
-		)
-	)
-	(zone
 		(net 22)
 		(net_name "/SW13")
 		(layer "F.Cu")
@@ -14567,6 +14565,44 @@
 				(xy 167.589061 170.326962) (xy 167.35329 170.563676) (xy 167.345023 170.567119) (xy 167.336743 170.563709)
 				(xy 167.33671 170.563676) (xy 167.100938 170.326962) (xy 167.097528 170.318682) (xy 167.098762 170.313474)
 				(xy 167.216766 170.077468) (xy 167.223531 170.0716) (xy 167.227231 170.071) (xy 167.462769 170.071)
+			)
+		)
+	)
+	(zone
+		(net 17)
+		(net_name "/SW8")
+		(layer "F.Cu")
+		(uuid "67ec846c-c976-4855-b652-25b223bcf57b")
+		(name "$teardrop_padvia$")
+		(hatch full 0.1)
+		(priority 30000)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(filled_areas_thickness no)
+		(fill yes
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 1)
+			(island_area_min 10)
+		)
+		(polygon
+			(pts
+				(xy 218.071451 132.779772) (xy 218.248228 132.956549) (xy 219.282532 131.982136) (xy 218.435707 130.731429)
+				(xy 217.265933 131.982136)
+			)
+		)
+		(filled_polygon
+			(layer "F.Cu")
+			(pts
+				(xy 218.071451 132.779772) (xy 218.248228 132.956549) (xy 219.282532 131.982136) (xy 218.435707 130.731429)
+				(xy 217.265933 131.982136)
 			)
 		)
 	)
@@ -15834,46 +15870,6 @@
 				(xy 201.681616 91.233157) (xy 201.678537 91.238598) (xy 200.44619 92.470945) (xy 200.437917 92.474372)
 				(xy 200.429644 92.470945) (xy 200.427281 92.467548) (xy 199.865217 91.241491) (xy 199.864886 91.232544)
 				(xy 199.869662 91.22669) (xy 201.128694 90.441559) (xy 201.137525 90.44009)
-			)
-		)
-	)
-	(zone
-		(net 17)
-		(net_name "/SW8")
-		(layer "F.Cu")
-		(uuid "da791815-2b67-4800-824f-c2fe6f2ffb62")
-		(name "$teardrop_padvia$")
-		(hatch full 0.1)
-		(priority 30013)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(filled_areas_thickness no)
-		(fill yes
-			(thermal_gap 0.5)
-			(thermal_bridge_width 0.5)
-			(island_removal_mode 1)
-			(island_area_min 10)
-		)
-		(polygon
-			(pts
-				(xy 218.071451 132.779772) (xy 218.248228 132.956549) (xy 219.282532 131.982136) (xy 218.435707 130.731429)
-				(xy 217.265933 131.982136)
-			)
-		)
-		(filled_polygon
-			(layer "F.Cu")
-			(pts
-				(xy 218.442229 130.741582) (xy 218.443925 130.743567) (xy 219.276948 131.973889) (xy 219.278749 131.982661)
-				(xy 219.275283 131.988965) (xy 218.256493 132.948761) (xy 218.248121 132.95194) (xy 218.240197 132.948518)
-				(xy 218.071472 132.779793) (xy 217.274013 131.990137) (xy 217.270545 131.981881) (xy 217.273699 131.973832)
-				(xy 218.425695 130.742133) (xy 218.433846 130.738434)
 			)
 		)
 	)
